@@ -314,6 +314,10 @@ export interface GetSalesInvoiceSalesInvoiceCommentLine {
 interface SalesInvoiceDimension {
   dimensionName: string;
   dimensionItem: string;
+  /**Dimension item code (when this is given, the dimensionitem element is ignored) */
+  dimensionItemCode?: string;
+  /**Dimension item name (when this is given, the dimensionitem element is ignored) */
+  dimensionItemName?: string;
 }
 
 interface GetSalesInvoiceAttachment {
@@ -342,6 +346,10 @@ interface SalesInvoiceProcessHistoryLine {
 export interface SalesInvoiceParameters {
   method: 'add' | 'edit';
   id?: number;
+  /** Prevents new dimension headers and dimension items from being created automatically.
+   * Returns an error if the specified dimension item does not exist.
+   * 1 = blocking enabled */
+  useOnlyExistingDimensions?: number;
 }
 
 export interface SalesInvoice {

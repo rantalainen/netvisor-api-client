@@ -904,7 +904,7 @@ export const PROPERTY_ORDER: Record<string, string[]> = {
   'SalesInvoiceListItem.invoiceStatus': ['value', 'attr'],
   'SalesInvoiceListItem.invoiceStatus.attr': ['substatus', 'isincollection'],
   'SalesInvoiceListParameters': ['listType', 'invoicesAboveNetvisorKey', 'beginInvoiceDate', 'endInvoiceDate', 'invoiceNumber', 'invoiceStatus', 'lastModifiedStart', 'lastModifiedEnd', 'salesInvoiceBatchId', 'customerCode', 'customerNetvisorKey', 'secondName', 'secondNameNetvisorKey', 'invoicingCustomerCountryCode', 'replyOption', 'includeModifiedPayments'],
-  'SalesInvoiceParameters': ['method', 'id'],
+  'SalesInvoiceParameters': ['method', 'id', 'useOnlyExistingDimensions'],
   'SalesInvoiceProductLine': ['salesInvoiceProductLine'],
   'SalesInvoiceProductLine.salesInvoiceProductLine': ['productIdentifier', 'productName', 'productUnitPrice', 'productUnitPurchasePrice', 'productVatPercentage', 'salesInvoiceProductLineQuantity', 'salesInvoiceProductLineDiscountPercentage', 'salesInvoiceProductLineFreetext', 'salesInvoiceProductLineVatSum', 'salesInvoiceProductLineSum', 'salesInvoiceProductLineInventoryId', 'accountingAccountSuggestion', 'dimension', 'provisionPercentage', 'accrualrule', 'productUnitName', 'deliveryDate', 'orderNumber', 'proposedAccount', 'accountDimensionText'],
   'SalesInvoiceProductLine.salesInvoiceProductLine.deliveryDate': ['value', 'attr'],
